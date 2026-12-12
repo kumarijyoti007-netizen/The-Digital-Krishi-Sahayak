@@ -1,0 +1,6 @@
+{
+  "name": "Smart Krishi Sahayak",
+  "description": "Multilingual digital farming assistant for rural farmers in Bihar offering crop recommendations, live weather updates, cultivation cost calculation, crop disease diagnosis, and official government schemes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
